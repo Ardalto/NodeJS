@@ -102,3 +102,33 @@
 
 <input type="checkbox" id="vitoria-item" />
 <label for="vitoria-item">Ao final, vence quem acumulou mais pontos</label>
+
+# 🏎️ Mario Kart.JS
+
+Projeto desenvolvido durante o curso de **Node.js** da **DIO (Digital Innovation One)**. O objetivo foi criar uma lógica de simulação de corridas baseada no jogo Mario Kart usando JavaScript puro e lógica de programação.
+
+## 🎲 Como funciona
+O simulador sorteia:
+1. **Pista:** Pode ser uma Reta, Curva ou um Confronto.
+2. **Resultado:** Baseado nos atributos de cada personagem (Velocidade, Manobrabilidade e Poder).
+
+## 🛠️ Tecnologias Utilizadas
+* **JavaScript** (Lógica de programação)
+* **Node.js** (Ambiente de execução)
+* **Git & GitHub** (Versionamento de código)
+
+## 🏁 Regras da Corrida
+* **Reta:** O personagem mais rápido ganha vantagem.
+* **Curva:** O personagem com maior manobrabilidade se sai melhor.
+* **Confronto:** O personagem mais forte ganha (e pode lançar cascos!).
+* Vence quem tiver mais pontos ao final de 5 rodadas!
+
+## 🚀 Como rodar o projeto
+1. Clone este repositório.
+2. Abra o terminal na pasta do projeto.
+3. Digite o comando:
+   ```bash
+   node src/index.js
+
+
+   ⌨️ com ❤️ por Ardalto.
